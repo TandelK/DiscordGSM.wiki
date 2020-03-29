@@ -1,0 +1,3 @@
+Welcome to the DiscordGSM wiki!
+
+[![](https://camo.githubusercontent.com/57cb4edeeac77e8b3d5d231ab49f905514a73366/68747470733a2f2f7777772e6865726f6b7563646e2e636f6d2f6465706c6f792f627574746f6e2e7376673f73616e6974697a653d74727565)](https://heroku.com/deploy)
